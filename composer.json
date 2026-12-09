@@ -1,6 +1,7 @@
 {
     "name": "fed/ss-components-files",
     "version": "0.1.0",
+    "license": "MIT",
     "type": "ewma-module",
     "description": "ewma module ss-components-files",
     "minimum-stability": "stable",
