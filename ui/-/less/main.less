@@ -1,0 +1,69 @@
+// head {
+@__nodeId__: ~"ss_components_files_ui__main";
+// }
+
+.@{__nodeId__} {
+
+    > .files {
+        display: flex;
+        flex-wrap: wrap;
+
+        > .file {
+            padding: 5px;
+            width: 33%;
+
+            box-sizing: border-box;
+
+            display: flex;
+            align-items: center;
+
+            > .left {
+                align-self: self-start;
+
+                .icon {
+                    width: 25px;
+                    height: 25px;
+                }
+            }
+
+            > .right {
+                padding: 0 10px;
+
+                flex-grow: 1;
+
+                .name {
+                    font-weight: bold;
+                    color: #303030;
+                    font-size: 11px;
+                }
+
+                .description {
+                    margin-top: 5px;
+                    color: #a0a0a0;
+                }
+            }
+        }
+    }
+
+    @media all and(min-width: 0px) {
+
+        > .files > .file {
+            width: 100%;
+            max-width: 100vw;
+        }
+    }
+
+    @media all and(min-width: 480px) {
+
+        > .files > .file {
+            width: 50%;
+        }
+    }
+
+    @media all and(min-width: 700px) {
+
+        > .files > .file {
+            width: 33%;
+        }
+    }
+}
